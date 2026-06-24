@@ -105,7 +105,7 @@ X = [
 y = [1, 1, 0, 0, 1, 0]
 
 forest = random_forest(X,y,5)
-print('bootstrap sampling: ', bootstrap_sampling(X, y))
+print('Bootstrap sampling: ', bootstrap_sampling(X, y))
 print("Gini:",gini(y))
 print("Best split:",best_split(X, y, [0,2]))
 
